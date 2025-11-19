@@ -1,0 +1,23 @@
+doctype html
+html(lang="en")
+
+   head 
+      meta(charset="UTF-8")
+      meta(name="viewport" content="width=device-width, initial-scale=1.0")
+      title Python Hybrid Hangman 
+      link(rel="shortcut icon", type="image/x-icon" href="/images/logo.png")
+      link(rel="stylesheet", href="/stylesheets/mainmenu.css")
+   body 
+      .container
+      .left-side
+        .character
+          .dialog
+            h2 Hello, my name is Natasha.
+            p Greetings to you, please select a button that you prefer.
+          img(src="/images/character_4.png" alt="Character")
+      .right-side
+         .main-menu
+            button.menu-button(onclick="location.href='flip_card'") Start Game
+            button.menu-button(onclick="location.href='leaderboard'") View Ranking
+            button.menu-button.logout-button(onclick="location.href='welcome'") Logout
+   

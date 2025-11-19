@@ -1,0 +1,28 @@
+doctype html
+html(lang="en")
+   head 
+      meta(charset="UTF-8")
+      meta(name="viewport" content="width=device-width, initial-scale=1.0")
+      title Python Hybrid Hangman 
+      link(rel="shortcut icon", type="image/x-icon" href="/images/logo.png")
+      link(rel="stylesheet" href="/stylesheets/flip.css")
+      script(src="/javascripts/flip.js") 
+   body 
+      .container
+         .left-container
+            .character
+              img(src="/images/character_2.png" alt="Character")
+              .dialog
+                h2 Hello, my name is Hafeez Khan.
+                p Welcome to Python Hybrid Hangman game. Please select one card before we start playing the game....
+
+         .maincontainer
+            - for (var i = 0; i < 30; i++)
+               .card-wrapper
+                  .thecard
+                     .thefront 
+                        img(src="/images/logo.png" alt="Logo" class="card-logo")
+                     .theback 
+                        span.card-number= i + 1
+                        a.view-button(href="qr_code" id="view-button") View
+

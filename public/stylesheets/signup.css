@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Poppins', sans-serif;
+}
+
+body {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   background: #c09d4c;
+}
+
+#wrapper {
+   position: relative;
+   display: flex;
+   width: 850px;
+   height: 550px;
+   background: transparent;
+   border: 2px solid #54362e;
+   justify-content: flex-start;
+}
+
+#wrapper img {
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 40%; 
+   height: 100%;
+   object-fit: cover; 
+}
+
+#form-box {
+   position: absolute;
+   width: 25%;
+   height: 65%;
+   background: #54362e;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   padding: 20px;
+   box-sizing: border-box;
+   color: white;
+   margin-left: 350px;
+}
+
+#form-box h2{
+   margin-bottom: 20px;
+   text-align: center;
+   width: 100%;
+}
+
+#input-box {
+   position: relative;
+   margin-bottom: 30px;
+   width: 350px;
+}
+
+#input-box label {
+   display: block; 
+   margin-bottom: 10px; 
+   color: white;
+   font-weight: 500;
+}  
+
+#input-box input {
+   width: calc(100% - 40px); 
+   padding: 10px;
+   padding-left: 30px; 
+   border: none;
+   border-radius: 5px;
+   margin-bottom: 20px;
+}
+
+#input-box i {
+   position: absolute;
+   top: 55%;
+   left: 10px; 
+   transform: translateY(-50%);
+   color: #c09d4c; 
+   font-size: 18px;
+}
+
+#btn {
+   display: flex;
+   justify-content: center;
+   margin-top: 20px;
+}
+
+#btn button {
+   padding: 10px 20px;
+   border: none;
+   border-radius: 5px;
+   background: white;
+   color: #c09d4c;
+   font-size: 16px;
+   cursor: pointer;
+}
+
+#btn button:hover {
+   background: #c09d4c;
+   color: #54362e;
+}
+
+
+#logreg-link {
+   margin-top: 20px;
+   text-align: center;
+}
+
+#logreg-link a {
+   color: #c09d4c;
+   text-decoration: none;
+}

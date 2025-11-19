@@ -1,0 +1,27 @@
+doctype html
+html(lang="en")
+   head 
+      meta(charset="UTF-8")
+      meta(name="viewport" content="width=device-width, initial-scale=1.0")
+      title Python Hybrid Hangman 
+      link(rel="shortcut icon", type="image/x-icon" href="/images/logo.png")
+      link(rel="stylesheet" href="/stylesheets/flip_2.css")
+      script(src="/javascripts/flip.js") 
+   body 
+      .container
+         .left-container
+            .character
+              img(src="/images/character_3.png" alt="Character")
+              .dialog
+                h2 Hello, my name is Zaynab Bibi.
+                p Congratulation folk. You are one step ahead. Now please select the card that you chosen previously to start the game....
+
+         .maincontainer
+            - for (var i = 0; i < 30; i++)
+               .card-wrapper
+                  .thecard
+                     .thefront 
+                        span.card-number= i + 1
+                     .theback 
+                        img(src="/images/logo.png" alt="Logo" class="card-logo")
+                        a.view-button(href=`/hangman_${i + 1}` id=`view-button-${i + 1}`) View

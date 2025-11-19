@@ -1,0 +1,30 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Python Hybrid Hangman
+    link(rel="shortcut icon", type="image/x-icon" href="/images/logo.png")
+    link(rel="stylesheet" href="/stylesheets/hangman.css")
+    script(src="/javascripts/hangman_25.js" defer) 
+  body
+    .game-modal 
+      .content 
+        img(src="/images/lost.gif", alt="gif")
+        h4 Game Over! 
+        p 
+          | The correct word was: 
+          b rainbow 
+        a.play-again(href="flip_card" id="play-again") Play Again
+    .container 
+      .hangman-box 
+        img(src="/images/hangman-0.png", alt="hangman-img")
+      .game-box 
+        ul.word-display 
+        h4.hint-text 
+          | Hint: 
+          b Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        h4.guesses-text 
+          | Incorrect guesses: 
+          b 0 / 6
+        .keyboard 

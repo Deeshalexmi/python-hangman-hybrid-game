@@ -1,0 +1,40 @@
+doctype html
+html(lang="en")
+
+  head 
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Python Hybrid Hangman 
+    link(rel="shortcut icon", type="image/x-icon" href="/images/logo.png")
+    link(rel="stylesheet", href="/stylesheets/signup.css")
+    link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css")
+
+  body 
+
+    #wrapper 
+      img(src="/images/character.png", alt="Character Image")
+      
+    #form-box 
+      h2 Sign Up 
+      form(action="/signup", method="post") 
+        #input-box 
+          label(for="username") Username
+          input(type="text" id="username" name="username" required)
+          i.fa-solid.fa-user
+
+        #input-box 
+          label(for="password") Password
+          input(type="password" id="password" name="password" required)
+          i.fa-solid.fa-lock
+
+        #input-box 
+          label(for="email") Email
+          input(type="email" id="email" name="email" required)
+          i.fa-solid.fa-envelope 
+
+        #btn 
+          button(type="submit") Sign Up
+
+        #logreg-link 
+          p Already have an account? 
+            a(href="login", class="register-link") Login Now

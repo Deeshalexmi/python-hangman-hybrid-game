@@ -1,0 +1,29 @@
+doctype html
+html(lang="en")
+
+   head 
+      meta(charset="UTF-8")
+      meta(name="viewport" content="width=device-width, initial-scale=1.0")
+      title Python Hybrid Hangman 
+      link(rel="shortcut icon", type="image/x-icon" href="/images/logo.png")
+      link(rel="stylesheet", href="/stylesheets/leaderboard.css")
+
+   body 
+      section.leaderboard 
+         h2 Ranking 
+         img(src="/images/share.png", alt="share" width="20" height="20")
+         ol 
+            each entry in leaderboard
+               li 
+                  p.name= entry.username 
+                  .award 
+                     p.score= entry.score
+                     if entry.score === highestScore
+                        img(src="/images/reward.png", alt="award" width="50" height="50")
+         .button-container 
+            button(id="refresh-button") Refresh
+
+   script.
+      document.getElementById('refresh-button').addEventListener('click', function() {
+        location.reload();
+      });

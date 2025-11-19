@@ -1,0 +1,83 @@
+/* General body styles */
+body {
+   font-family: Arial, sans-serif;
+   background-color: #c09d4c;
+   color: #333;
+   margin: 0;
+   padding: 0;
+ }
+ 
+ /* Leaderboard section styles */
+ .leaderboard {
+   width: 80%;
+   margin: 50px auto;
+   background-color: #fff;
+   padding: 20px;
+   border-radius: 8px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+ }
+ 
+ .leaderboard h2 {
+   text-align: center;
+   margin-bottom: 20px;
+ }
+ 
+ .leaderboard img[alt="share"] {
+   display: block;
+   margin: 0 auto 20px;
+ }
+ 
+ /* Ordered list styles */
+ .leaderboard ol {
+   list-style-type: none;
+   padding: 0;
+ }
+ 
+ .leaderboard ol li {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 10px;
+   border-bottom: 1px solid #ddd;
+ }
+ 
+ .leaderboard ol li:last-child {
+   border-bottom: none;
+ }
+ 
+ /* Name and score styles */
+ .leaderboard .name {
+   font-weight: bold;
+   font-size: 1.2em;
+ }
+ 
+ .leaderboard .award {
+   display: flex;
+   align-items: center;
+ }
+ 
+ .leaderboard .score {
+   margin-right: 10px;
+   font-size: 1.2em;
+   color: #4caf50;
+ }
+ 
+ /* Button container styles */
+ .button-container {
+   text-align: center;
+   margin-top: 20px;
+ }
+ 
+ .button-container button {
+   text-decoration: none;
+   color: #fff;
+   background-color: #54362e;
+   padding: 10px 20px;
+   margin: 0 10px;
+   border-radius: 5px;
+   transition: background-color 0.3s;
+ }
+ 
+ .button-container button:hover {
+   background-color: #c09d4c;
+ }

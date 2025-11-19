@@ -1,0 +1,132 @@
+body {
+  margin: 0px;
+  background: #c09d4c;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.left-side {
+  width: 45%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.right-side {
+  width: 45%;
+  margin-left: 20px; /* Add space between terms & conditions box and character */
+}
+
+.character {
+  position: relative;
+  width: 90%; /* Adjust this percentage for a medium size */
+  display: block;
+  margin: 0 auto; /* Center the image */
+  margin-top: 10px;
+}
+
+.dialog {
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  position: absolute;
+  top: 10%;
+  right: -20%;
+  width: 50%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.dialog::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -20px; /* Adjust as needed to position the arrow correctly */
+  transform: translateY(-50%);
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent #f1f1f1 transparent transparent;
+}
+
+
+.terms-conditions-box {
+  max-width: 460px;
+  background-color: #54362e;
+  color: white;
+  font-family: "Mont serrat";
+  padding: 10px 50px;
+  border-radius: 15px;
+}
+
+.terms-conditions-box ul {
+  padding: 0 20px;
+  height: 400px;
+  overflow-y: auto;
+  font-size: 14px;
+  font-weight: 500;
+  color: #f1f1f1 ;
+}
+
+.terms-conditions-box ul::-webkit-scrollbar{
+  width: 2px;
+  background-color: #282828;
+}
+
+.terms-conditions-box ul::-webkit-scrollbar-thumb{
+  background-color: #c09d4c;
+}
+
+.terms-conditions-box h2{
+  text-transform: uppercase;
+}
+
+.terms-conditions-box h4{
+  font-size: 20px;
+  text-align: center;
+  padding: 0 40px;
+}
+
+.terms-conditions-box h4 span{
+  color: #c09d4c;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+a.btn {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 50px;
+   width: calc(50% - 6px);
+   border: none;
+   outline: none;
+   color: #54362e;
+   background-color: #c09d4c;
+   font-size: 16px;
+   letter-spacing: 1px;
+   text-transform: uppercase;
+   margin-top: 10px;
+   border-radius: 20px;
+   cursor: pointer;
+   text-decoration: none;
+}
+
+a.btn:hover{
+  background-color: #f0eeee;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
